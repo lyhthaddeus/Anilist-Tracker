@@ -1,0 +1,11 @@
+VIEWER = """
+query {
+    Viewer {
+        id
+        name
+        avatar {
+            medium
+        }
+    }
+}
+"""
